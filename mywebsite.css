@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0.5px;
+    box-sizing: border-box;
+}
+body{
+    --primary:gold;
+
+    background-color:var(--primary);
+    font-family: "Poppins","Lota",sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    display: flex;
+    overflow-x: scroll;
+    overflow-y: scroll;
+}
+.whole{
+    background-color: rgba(240, 255, 255, 0.022);
+    font-weight: 500;
+    gap: 10px;
+}
+.top{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.head{
+    padding: 10px 10px;
+    font-weight: 500;
+    display: flex;
+    flex-direction: column;
+}
+.head >h3{
+    font-weight: 700;
+}
+.head >p{
+    font-size: 13.5px;
+    font-weight: 300;
+}
+.head >p:hover{
+    color: rgb(0, 255, 42);
+    text-decoration: wavy gold;
+}
+.head >h3:hover{
+    color: rgb(0, 255, 42);
+}
+.navigation{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    background-color: white;
+    border-radius: 5px;
+}
+.navigation >ul{
+    display: flex;
+    justify-content: right;
+    flex-direction: row;
+    align-items:flex-end;
+    list-style-type: none;
+    gap: 40px;
+    padding: 5px 10px;
+    font-size: medium;
+    font-size: 20px;
+    font-weight: 600;
+}
+.navigation >ul li{
+    cursor: pointer;
+}
+.navigation >ul li:hover{
+    color: chocolate;
+    font-style: bold;
+    text-decoration: underline rgb(112, 13, 204);
+}
+.body{
+    font-size: 20px;
+    font-weight: 400;
+    font-style: normal;
+    padding-top: 10px;
+}
+.products{
+    font-family: "Times New Roman";
+    font-size: 20px;
+    gap: 5px;
+    display: flex;
+    flex-direction: column;
+}
+.info{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.814);
+    color:white;
+    text-transform: uppercase;
+    border-radius: 10px;
+    padding: 10px;
+    gap: 5px;
+}
+.info:hover{
+    font-size: 30px;
+    background-color:rgba(0, 0, 0, 0.8);
+    font-display: block;
+}
+.info >:last-child{
+    color:red;
+    text-size-adjust: 35px;
+}
+.products >p:hover{
+    color:blue;
+}
+.services{
+    font-family: "Times New Roman";
+    font-size: 20px;
+    gap: 5px;
+    display: flex;
+    flex-direction: column;
+}
+.services >ol{
+    list-style-type:lower-roman;
+    font-weight: 400;
+}
+.contacts{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 15px;
+    font-family: "Times New Roman";
+}
+.contacts >p:hover{
+    color: black;
+}
+.contacts >h5:hover{
+    color: black;
+}
+.social >h4{
+    font-size: small;
+    font-weight: 600;
+    text-align: center;
+}
+.social >div{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+}
+.social >{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    
+}
